@@ -683,24 +683,22 @@
          ACADEMY CURRICULUM PATHWAYS
     ========================================================== --}}
     <section class="bg-[#F7F9FC] py-20 sm:py-24">
-        <div class="ml-container">
-
-            <div class="max-w-3xl mx-auto text-center ml-reveal">
-                <span class="text-sm font-bold uppercase tracking-widest text-[#C90000]">
-                    What you will learn
-                </span>
-
-                <h2 class="mt-4 text-3xl sm:text-4xl font-bold text-[#00104B]">
-                    Your AI learning journey, clearly mapped.
-                </h2>
-
-                <p class="mt-5 text-lg leading-8 text-slate-600">
-                    Progress from understanding artificial intelligence to
-                    building, troubleshooting and delivering real-world AI
-                    automation systems.
-                </p>
-            </div>
-
+      <div class="ml-container">
+        <div class="max-w-4xl mx-auto text-center ml-reveal">
+          <p class="text-sm font-bold uppercase tracking-widest text-[#C90000]">🇨🇦 MOOSE LOON AI ACADEMY</p>
+          <p class="mt-3 text-slate-600 font-semibold">Canadian Practical AI Skills for the Modern Workforce</p>
+          <h2 class="mt-5 text-3xl sm:text-4xl font-bold text-[#00104B]">Certificate in Artificial Intelligence &amp; Automation Systems</h2>
+          <p class="mt-4 text-lg font-bold text-[#C90000]">FROM AI BEGINNER TO PRACTICAL AI AUTOMATION SKILLS</p>
+          <p class="mt-3 text-slate-700 font-semibold">8 Weeks | 3 Learning Stages | 100% Self-Paced Online</p>
+        </div>
+        <div class="max-w-4xl mx-auto mt-10 text-slate-700 leading-8 text-base sm:text-lg space-y-4">
+          <h3 class="text-2xl font-bold text-[#00104B]">🌍 Transform Your Future with Artificial Intelligence</h3>
+          <p>Artificial Intelligence is transforming how we learn, teach, work, and prepare for the future. From personalized learning and smarter academic solutions to intelligent business automation, AI is creating new possibilities across education, industries, and the global workforce.</p>
+          <p>Whether you are a student, researcher, educator, entrepreneur, or aspiring professional, this programme equips you with practical AI knowledge and automation skills to enhance learning, improve productivity, support academic and professional development, and prepare for future career opportunities.</p>
+          <p class="font-semibold">Don’t just witness the AI revolution. Develop the skills to be part of it.</p>
+          <p>Explore new career possibilities with Moose Loon AI Academy and take the next step toward an AI-powered future.</p>
+        </div>
+        <div class="mt-14 text-center"><h3 class="text-2xl sm:text-3xl font-bold text-[#00104B]">🎓 Your AI Learning Journey</h3><p class="mt-3 text-slate-600">Foundation → Intermediate → Advanced</p></div>
             @php
                 $pathways = [
                     [
@@ -782,9 +780,15 @@
             <p class="mt-9 text-center text-sm text-slate-500">
                 One progressive learning journey: Foundation → Intermediate → Advanced.
             </p>
-        </div>
+<div class="mt-14 max-w-4xl mx-auto"><h3 class="text-2xl sm:text-3xl font-bold text-[#00104B] text-center">🎓 Complete AI Certification Pathway</h3><p class="mt-3 text-center font-semibold text-slate-700">FOUNDATION → INTERMEDIATE → ADVANCED</p><div class="mt-8 rounded-2xl bg-white border border-slate-200 p-6 sm:p-8"><h4 class="text-xl sm:text-2xl font-bold text-[#00104B]">Stage 01 — Foundation</h4><p class="mt-2 text-slate-600 font-semibold">Understand &amp; Apply Artificial Intelligence</p><h5 class="mt-5 font-bold text-[#C90000]">Key Learning Areas</h5><ol class="mt-3 list-decimal pl-6 space-y-2 text-slate-700 leading-7"><li>Artificial Intelligence Fundamentals — AI concepts, generative AI, and practical applications.</li><li>Prompt Engineering — Creating and improving effective AI prompts.</li><li>AI Tools &amp; Workplace Productivity — Applying AI to professional tasks, academic activities, and business operations.</li><li>AI Chatbots &amp; Assistants — Understanding chatbots, AI assistants, and intelligent agents.</li><li>Introduction to Workflow Automation — Understanding automation, n8n, APIs, webhooks, and connected systems.</li><li>Responsible AI &amp; Practical Assessment — AI ethics, privacy, security, and practical applications.</li></ol><p class="mt-5 text-slate-700 leading-7"><strong>Learning Outcome:</strong> Confidently use AI tools, create effective prompts, identify automation opportunities, and understand AI-powered workflows.</p></div>
+<div class="mt-8 rounded-2xl bg-white border border-slate-200 p-6 sm:p-8"><h4 class="text-xl sm:text-2xl font-bold text-[#00104B]">Stage 02 — Intermediate</h4><p class="mt-2 text-slate-600 font-semibold">Analyze, Build &amp; Troubleshoot AI Systems</p><h5 class="mt-5 font-bold text-[#C90000]">Key Learning Areas</h5><ol class="mt-3 list-decimal pl-6 space-y-2 text-slate-700 leading-7"><li>AI Systems &amp; Workflow Design — Understanding automation architecture and system operations.</li><li>APIs, Webhooks &amp; Integrations — Connecting applications using APIs, HTTP, JSON, and webhooks.</li><li>Automation Testing &amp; Troubleshooting — Debugging errors, analyzing logs, and identifying system failures.</li><li>Python, Machine Learning &amp; Databases — Introduction to programming, machine learning, and data management.</li><li>AI Models &amp; Structured Data — Working with large language models and structured outputs.</li><li>Security, Monitoring &amp; System Reliability — Authentication, error handling, monitoring, and system protection.</li></ol><p class="mt-5 text-slate-700 leading-7"><strong>Learning Outcome:</strong> Analyze AI systems, build connected workflows, troubleshoot automation failures, and improve system reliability.</p></div>
+<div class="mt-8 rounded-2xl bg-white border border-slate-200 p-6 sm:p-8"><h4 class="text-xl sm:text-2xl font-bold text-[#00104B]">Stage 03 — Advanced</h4><p class="mt-2 text-slate-600 font-semibold">Integrate, Deploy &amp; Commercialize AI Solutions</p><h5 class="mt-5 font-bold text-[#C90000]">Key Learning Areas</h5><ol class="mt-3 list-decimal pl-6 space-y-2 text-slate-700 leading-7"><li>Advanced AI &amp; Business Applications — Applying AI and automation to business challenges.</li><li>AI Workflow Automation with n8n — Building advanced workflows using n8n, APIs, and webhooks.</li><li>AI Chatbots &amp; Intelligent Agents — Developing conversational AI assistants and intelligent agents.</li><li>WhatsApp &amp; Voice AI Automation — Building WhatsApp AI agents, AI voice receptionists, and automated calling systems.</li><li>AI Systems Integration &amp; Practical Projects — Developing, testing, and demonstrating AI-powered business solutions.</li><li>AI Entrepreneurship &amp; Commercialization — Pricing automation services, presenting solutions, and acquiring clients.</li></ol><p class="mt-5 text-slate-700 leading-7"><strong>Learning Outcome:</strong> Design, integrate, and demonstrate AI automation solutions, develop intelligent agents, and explore AI-powered business opportunities.</p></div>
+<div class="mt-12"><h3 class="text-2xl font-bold text-[#00104B]">⭐ Why Choose Moose Loon AI Academy?</h3><ul class="mt-5 space-y-3 text-slate-700 leading-7"><li>✅ Practical AI Certification — Complete an 8-week structured training programme.</li><li>✅ Flexible Learning — Study 100% online at your own pace.</li><li>✅ 24/7 Instructor Support — Access round-the-clock instructor guidance and learning assistance throughout your training journey.</li><li>✅ Beginner-Friendly — No prior programming experience required.</li><li>✅ Industry-Relevant Skills — Develop practical AI systems and workflow automation skills.</li><li>✅ Verifiable Certification — Receive a certificate with online verification upon successful completion.</li><li>✅ Career Opportunity Support — Access guidance and support for local and international career opportunities.</li></ul></div>
+<div class="mt-12 rounded-2xl bg-[#00104B] text-white p-8 text-center"><h3 class="text-2xl font-bold">💰 Affordable AI Education</h3><p class="mt-4 text-4xl font-bold">KES 5,500 ONLY</p><p class="mt-2 text-blue-100">One-Time Payment | Complete 8-Week Programme</p><p class="mt-4 text-blue-100">Invest in practical AI skills that can strengthen your academic development, professional capabilities, entrepreneurship potential, and future career prospects.</p></div>
+<div class="mt-12 text-slate-700 leading-8 space-y-4"><h3 class="text-2xl font-bold text-[#00104B]">🌍 Your AI Skills. Your Passport to Global Opportunities.</h3><p>What if your AI skills became your passport to global career opportunities?</p><p>At Moose Loon AI Academy, we don’t just teach you Artificial Intelligence. We equip you with practical, job-ready AI skills and support you in accessing local and international employment opportunities.</p><p>Employers worldwide are increasingly seeking professionals who can apply Artificial Intelligence to solve problems, improve productivity, and develop innovative solutions.</p><p>Whether you aspire to work locally, pursue international opportunities, advance your career, or establish your own AI-powered business, practical AI skills can help you prepare for the next step.</p><p class="font-bold">Don’t just look for opportunities. Prepare yourself to qualify for them!</p></div>
+<div class="mt-12 text-center"><h3 class="text-2xl font-bold text-[#00104B]">🚀 Your AI Journey Starts Here</h3><p class="mt-3 text-lg font-semibold text-slate-700">Learn AI Today. Lead Tomorrow.</p><a href="{{ url('/curriculum') }}" class="mt-5 inline-flex items-center justify-center rounded-xl bg-[#C90000] px-9 py-4 font-bold text-white hover:bg-red-700">ENROLL NOW →</a><p class="mt-7 text-slate-600">🇨🇦 Canadian AI Education | Global Workforce Skills</p><p class="mt-2 text-slate-600">📍 Kipro Centre, 2nd Floor, Office B02-B, Sports Road, Westlands, Nairobi, Kenya.</p><p class="mt-2 text-slate-600">📞 Phone / WhatsApp: +254 119 066 667</p></div></div>
+      </div>
     </section>
-
 
     {{-- =========================================================
          BUILD REAL PROJECTS
@@ -1192,6 +1196,11 @@
     </section>
 
 
+    @php
+        // Use existing admin-managed Gallery photos featured on the homepage.
+        $studentPhoto1 = $featuredGalleryImages->first(fn ($item) => $item->media_type === 'photo' && strcasecmp(trim($item->title ?? ''), 'Wekesa Mark Tobbie') === 0);
+        $studentPhoto2 = $featuredGalleryImages->first(fn ($item) => $item->media_type === 'photo' && strcasecmp(trim($item->title ?? ''), 'Abdiweli Ali Musse') === 0);
+    @endphp
     {{-- =========================================================
          TESTIMONIALS
     ========================================================== --}}
@@ -1233,9 +1242,9 @@
                     <div class="mt-6 pt-5 border-t border-slate-100">
                         <div class="flex items-center gap-4">
                             <div class="w-14 h-14 shrink-0 rounded-full overflow-hidden bg-[#00104B] flex items-center justify-center">
-                                @if(\Illuminate\Support\Facades\Storage::disk('public')->exists('testimonials/wekesa-mark-tobbie.jpg'))
+                                @if($studentPhoto1)
                                     <img
-                                        src="{{ \Illuminate\Support\Facades\Storage::disk('public')->url('testimonials/wekesa-mark-tobbie.jpg') }}"
+                                        src="{{ \Illuminate\Support\Facades\Storage::disk('public')->url($studentPhoto1->image_path) }}"
                                         alt="Wekesa Mark Tobbie"
                                         class="w-full h-full object-cover"
                                         loading="lazy"
@@ -1279,9 +1288,9 @@
                     <div class="mt-6 pt-5 border-t border-slate-100">
                         <div class="flex items-center gap-4">
                             <div class="w-14 h-14 shrink-0 rounded-full overflow-hidden bg-[#00104B] flex items-center justify-center">
-                                @if(\Illuminate\Support\Facades\Storage::disk('public')->exists('testimonials/abdiweli-ali-musse.jpg'))
+                                @if($studentPhoto2)
                                     <img
-                                        src="{{ \Illuminate\Support\Facades\Storage::disk('public')->url('testimonials/abdiweli-ali-musse.jpg') }}"
+                                        src="{{ \Illuminate\Support\Facades\Storage::disk('public')->url($studentPhoto2->image_path) }}"
                                         alt="Abdiweli Ali Musse"
                                         class="w-full h-full object-cover"
                                         loading="lazy"
