@@ -65,7 +65,6 @@
     ];
 
     $extra = $extras[$stage];
-    $moduleCount = count($pathway['modules']);
 @endphp
 
 @section('title', $pathway['title'] . ' Curriculum - Moose Loon AI Academy')
@@ -80,9 +79,7 @@
         </a>
 
         <div class="mt-10 max-w-3xl">
-            <span class="inline-block rounded-full border border-white/20 px-4 py-2 text-xs font-bold uppercase tracking-widest text-blue-100">
-                {{ $moduleCount }} curriculum modules
-            </span>
+
 
             <h1 class="mt-6 text-4xl sm:text-5xl font-bold">
                 {{ $pathway['title'] }}
@@ -135,9 +132,6 @@
                 </p>
 
                 <div class="mt-6 border-t border-slate-200 pt-6">
-                    <p class="text-sm font-bold text-[#00104B]">
-                        {{ $moduleCount }} modules
-                    </p>
                     <p class="mt-2 text-sm text-slate-600">
                         Part of the Certificate in Artificial Intelligence &amp; Automation Systems learning pathway.
                     </p>
@@ -147,35 +141,7 @@
     </div>
 </section>
 
-<section class="bg-[#F7F9FC] py-16 sm:py-20">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <span class="text-xs font-bold uppercase tracking-widest text-[#C90000]">
-            Full module breakdown
-        </span>
 
-        <h2 class="mt-3 text-3xl font-bold text-[#00104B]">
-            Explore all {{ $moduleCount }} modules
-        </h2>
-
-        <p class="mt-4 max-w-3xl text-slate-600 leading-7">
-            The following titles reflect the curriculum for this stage.
-            Each module contributes to the practical skills developed throughout the programme.
-        </p>
-
-        <ol class="mt-9 grid gap-3 md:grid-cols-2">
-            @foreach($pathway['modules'] as $index => $module)
-                <li class="flex items-start gap-4 rounded-xl border border-slate-200 bg-white p-5">
-                    <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#00104B] text-xs font-bold text-white">
-                        {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
-                    </span>
-                    <span class="pt-1 font-semibold leading-6 text-[#00104B]">
-                        {{ $module }}
-                    </span>
-                </li>
-            @endforeach
-        </ol>
-    </div>
-</section>
 
 <section class="bg-white py-16 sm:py-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -221,9 +187,6 @@
                 <a href="{{ route('curriculum.stage', ['stage' => $slug]) }}"
                    @if($slug === $stage) aria-current="page" @endif
                    class="rounded-xl border p-5 transition hover:shadow-md {{ $slug === $stage ? 'border-[#00104B] bg-blue-50' : 'border-slate-200 bg-white hover:border-[#00104B]' }}">
-                    <span class="text-xs font-bold text-[#C90000]">
-                        {{ count($other['modules']) }} modules
-                    </span>
                     <h3 class="mt-2 text-lg font-bold text-[#00104B]">
                         {{ $other['title'] }}
                     </h3>
