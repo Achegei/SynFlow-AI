@@ -35,7 +35,7 @@
                 </p>
 
                 <p class="mt-6 font-bold text-white">
-                    Application Deadline: Sunday, 13 December 2026, at 11:59 PM (EAT).
+                    Application Deadline: Sunday, 20 December 2026, at 11:59 PM (EAT).
                 </p>
 
                 <a href="#appy"
@@ -134,7 +134,7 @@
                     </h2>
 
                     <p class="text-lg font-bold text-[#C90000]">
-                        Sunday, 13 December 2026, at 11:59 PM (EAT).
+                        Sunday, 20 December 2026, at 11:59 PM (EAT).
                     </p>
                 </section>
 
