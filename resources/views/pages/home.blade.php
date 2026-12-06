@@ -297,6 +297,272 @@
             transform: none;
         }
     }
+
+    /* CLASSROOM HERO */
+
+    .ml-classroom-hero {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        background: #00104B;
+        color: #fff;
+    }
+
+    .ml-classroom-background {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        z-index: -2;
+    }
+
+    .ml-classroom-overlay {
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background: linear-gradient(
+            90deg,
+            rgba(0, 10, 50, .98) 0%,
+            rgba(0, 16, 75, .90) 27%,
+            rgba(0, 16, 75, .65) 48%,
+            rgba(0, 16, 75, .12) 78%,
+            rgba(0, 16, 75, .06) 100%
+        );
+    }
+
+    .ml-classroom-inner {
+        min-height: 640px;
+        display: flex;
+        align-items: center;
+        padding-top: 72px;
+        padding-bottom: 72px;
+    }
+
+    .ml-classroom-copy {
+        width: 100%;
+        max-width: 610px;
+    }
+
+    .ml-classroom-eyebrow {
+        font-size: 12px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: .14em;
+        border-left: 3px solid #C90000;
+        padding-left: 12px;
+        margin-bottom: 24px;
+        color: #fff;
+    }
+
+    .ml-classroom-copy h1 {
+        font-size: clamp(34px, 4.2vw, 58px);
+        font-weight: 800;
+        letter-spacing: -.035em;
+        line-height: 1.12;
+        color: #fff;
+    }
+
+    .ml-classroom-copy h1 span {
+        display: block;
+        color: #FF7777;
+    }
+
+    .ml-classroom-description {
+        margin-top: 24px;
+        font-size: 18px;
+        line-height: 1.7;
+        color: #F1F5F9;
+        max-width: 550px;
+    }
+
+    .ml-classroom-secondary {
+        margin-top: 15px;
+        font-size: 15px;
+        line-height: 1.7;
+        color: #DCE5F4;
+        max-width: 520px;
+    }
+
+    .ml-classroom-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-top: 30px;
+    }
+
+    .ml-classroom-primary,
+    .ml-classroom-partner {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 14px 26px;
+        border-radius: 6px;
+        font-weight: 700;
+        font-size: 15px;
+        color: #fff;
+        transition: background-color .2s ease;
+    }
+
+    .ml-classroom-primary {
+        background: #C90000;
+    }
+
+    .ml-classroom-primary:hover {
+        background: #A90000;
+        color: #fff;
+    }
+
+    .ml-classroom-partner {
+        border: 1px solid rgba(255,255,255,.65);
+        background: rgba(0,16,75,.25);
+    }
+
+    .ml-classroom-partner:hover {
+        background: rgba(255,255,255,.15);
+        color: #fff;
+    }
+
+    .ml-classroom-trust {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 20px;
+        margin-top: 28px;
+        font-size: 12px;
+        font-weight: 600;
+        color: #E2E8F0;
+    }
+
+    /* ADMISSIONS TICKER */
+
+    .ml-academy-ticker {
+        display: flex;
+        align-items: stretch;
+        min-height: 49px;
+        background: #C90000;
+        color: #fff;
+        overflow: hidden;
+    }
+
+    .ml-ticker-label,
+    .ml-ticker-control {
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 12px 20px;
+        background: #00104B;
+        color: #fff;
+        font-size: 12px;
+        font-weight: 700;
+        white-space: nowrap;
+        z-index: 1;
+    }
+
+    .ml-ticker-control {
+        padding: 12px;
+        cursor: pointer;
+    }
+
+    .ml-ticker-window {
+        flex: 1;
+        min-width: 0;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+    }
+
+    .ml-ticker-track {
+        display: flex;
+        flex: 0 0 auto;
+        width: max-content;
+        animation: ml-academy-scroll 48s linear infinite;
+        will-change: transform;
+    }
+
+    .ml-ticker-group {
+        display: flex;
+        align-items: center;
+        flex-shrink: 0;
+    }
+
+    .ml-ticker-group span {
+        white-space: nowrap;
+        font-size: 14px;
+        font-weight: 600;
+        padding: 0 25px;
+        border-right: 1px solid rgba(255,255,255,.45);
+    }
+
+    @keyframes ml-academy-scroll {
+        from { transform: translateX(0); }
+        to { transform: translateX(-50%); }
+    }
+
+    .ml-ticker-window:hover .ml-ticker-track,
+    .ml-ticker-window:focus-within .ml-ticker-track,
+    .ml-ticker-track.ml-ticker-paused {
+        animation-play-state: paused;
+    }
+
+    @media (max-width: 767px) {
+
+        .ml-classroom-background {
+            position: relative;
+            display: block;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+
+        .ml-classroom-overlay {
+            display: none;
+        }
+
+        .ml-classroom-inner {
+            min-height: 0;
+            padding-top: 36px;
+            padding-bottom: 40px;
+        }
+
+        .ml-classroom-description {
+            font-size: 16px;
+        }
+
+        .ml-classroom-copy h1 {
+            font-size: clamp(30px, 8vw, 42px);
+        }
+
+        .ml-ticker-label {
+            font-size: 10px;
+            padding: 10px 12px;
+        }
+
+        .ml-ticker-group span {
+            font-size: 12px;
+            padding: 0 18px;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .ml-ticker-track {
+            animation: none;
+            will-change: auto;
+        }
+
+        .ml-ticker-window {
+            overflow-x: auto;
+        }
+
+        .ml-ticker-group[aria-hidden="true"],
+        .ml-ticker-control {
+            display: none;
+        }
+    }
+
+
 </style>
 
 @section('content')
@@ -304,119 +570,133 @@
     {{-- =========================================================
          HERO
     ========================================================== --}}
-    <section class="relative overflow-hidden bg-white">
-        <div class="ml-container">
-            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center py-16 sm:py-20 lg:py-24">
+    <section class="ml-classroom-hero"
+         aria-labelledby="academy-hero-title">
 
-                {{-- LEFT --}}
-                <div class="max-w-3xl">
+    <img
+        src="{{ asset('images/academy-classroom-hero.png') }}"
+        alt="Illustration of an AI training classroom with an instructor, learners and an automation workflow"
+        class="ml-classroom-background"
+        fetchpriority="high"
+        loading="eager"
+        decoding="async"
+    >
 
-                    <div class="inline-flex items-center gap-2 mb-7 ml-reveal">
-                        <span class="w-2 h-2 rounded-full bg-[#C90000]"></span>
+    <div class="ml-classroom-overlay"></div>
 
-                        <span class="text-sm font-semibold tracking-wide text-[#00104B] uppercase">
-                            Canadian AI Education
-                        </span>
-                    </div>
+    <div class="ml-container ml-classroom-inner">
 
-                    <h1 class="text-[2rem] sm:text-[2.5rem] lg:text-[2.75rem] xl:text-[3rem] font-bold tracking-tight leading-[1.08] text-[#00104B] ml-reveal ml-delay-1">
-                        Learn AI.
-                        <span class="block text-[#C90000]">
-                            Build with AI.
-                        </span>
-                        <span class="block">
-                            Prepare for what comes next.
-                        </span>
-                    </h1>
+        <div class="ml-classroom-copy">
 
-                    <p class="mt-7 text-base sm:text-lg leading-7 text-slate-600 max-w-2xl ml-reveal ml-delay-2">
-                        Moose Loon AI Academy provides practical, career-focused AI education
-                        for students, professionals, entrepreneurs, and organizations preparing
-                        for an AI-powered world.
-                    </p>
+            <p class="ml-classroom-eyebrow">
+                Practical Artificial Intelligence Education
+            </p>
 
-                    <p class="mt-5 text-base leading-7 text-slate-500 max-w-2xl ml-reveal ml-delay-3">
-                        Learn through structured courses, practical projects, modern AI tools,
-                        automation workflows, and hands-on application—not theory alone.
-                    </p>
+            <h1 id="academy-hero-title">
+                Learn AI.
+                <span>Build with AI.</span>
+                Prepare for what comes next.
+            </h1>
 
-                    {{-- CTA --}}
-                    <div class="mt-9 flex flex-wrap gap-4 ml-reveal ml-delay-4">
+            <p class="ml-classroom-description">
+                Develop practical artificial intelligence
+                and automation skills through our
+                eight-week online, self-paced programme.
+                Learn from anywhere, at your own pace.
+            </p>
 
-                        <a href="{{ route('choose.university') }}"
-                           class="inline-flex items-center justify-center px-7 py-3.5 rounded-lg bg-[#C90000] text-white font-semibold shadow-sm hover:bg-[#A90000] transition duration-200">
-                            Start Learning
-                            <span class="ml-2 text-lg leading-none">→</span>
-                        </a>
+            <p class="ml-classroom-secondary">
+                Explore modern AI tools, intelligent agents,
+                automation workflows and practical projects
+                designed for the modern workforce.
+            </p>
 
-                        <a href="{{ route('contactus') }}"
-                           class="inline-flex items-center justify-center px-7 py-3.5 rounded-lg border border-[#00104B] text-[#00104B] font-semibold hover:bg-[#00104B] hover:text-white transition duration-200">
-                            Partner with us
-                        </a>
+            <div class="ml-classroom-actions">
 
-                    </div>
+                <a href="{{ route('choose.university') }}"
+                   class="ml-classroom-primary">
+                    Start Learning
+                </a>
 
-                    {{-- TRUST POINTS --}}
-                    <div class="mt-9 flex flex-wrap gap-x-7 gap-y-3 text-sm text-slate-500 ml-reveal ml-delay-5">
-
-                        <div>
-                            Practical AI training
-                        </div>
-
-                        <div>
-                            Project-based learning
-                        </div>
-
-                        <div>
-                            Professional certification
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                {{-- RIGHT: ACADEMIC VISUAL --}}
-                <div class="relative ml-reveal-right">
-
-                    <div class="relative rounded-2xl overflow-hidden border border-slate-200 shadow-xl bg-[#F7F9FC]">
-
-                        <div class="absolute top-0 left-0 right-0 h-1 bg-[#C90000] z-20"></div>
-
-                        <img src="{{ asset('images/hero-ai-learning.png') }}"
-                             alt="Students learning artificial intelligence at Moose Loon AI Academy"
-                             class="w-full h-[420px] sm:h-[500px] lg:h-[560px] object-cover ml-image-slide opacity-100">
-
-                        <img src="{{ asset('images/hero-ai-building.png') }}"
-                             alt="Practical AI learning and technology education"
-                             class="absolute inset-0 w-full h-[420px] sm:h-[500px] lg:h-[560px] object-cover ml-image-slide opacity-0">
-
-                        <img src="{{ asset('images/hero-ai-careers.png') }}"
-                             alt="AI education and practical learning"
-                             class="absolute inset-0 w-full h-[420px] sm:h-[500px] lg:h-[560px] object-cover ml-image-slide opacity-0">
-
-                    </div>
-
-                    {{-- SMALL ACADEMIC CARD --}}
-                    <div class="absolute -bottom-5 left-5 sm:left-8 bg-white border border-slate-200 shadow-xl rounded-xl px-5 py-4 max-w-xs ml-reveal ml-delay-3">
-
-                        <div>
-                            <p class="font-bold text-[#00104B]">
-                                Learn by building
-                            </p>
-
-                            <p class="text-sm text-slate-500 mt-1">
-                                Practical projects designed around modern AI applications.
-                            </p>
-                        </div>
-
-                    </div>
-
-                </div>
+                <a href="{{ route('contactus') }}"
+                   class="ml-classroom-partner">
+                    Partner with us
+                </a>
 
             </div>
+
+            <div class="ml-classroom-trust">
+                <span>100% Online</span>
+                <span>Self-Paced</span>
+                <span>Practical Projects</span>
+                <span>Professional Certification</span>
+            </div>
+
         </div>
-    </section>
+
+    </div>
+
+</section>
+
+{{-- HOMEPAGE PROMOTIONAL TICKER --}}
+
+@php
+    $academyTickerItems = [
+        'Learn AI Today. Lead Tomorrow.',
+        'Course Fee: KES 5,500 Only',
+        '8 Weeks of Practical AI Education',
+        '100% Online and Self-Paced',
+        'Build AI Agents and Automation Workflows',
+        'Call / WhatsApp: +254 119 066 667',
+        'Kipro Centre, Westlands, Nairobi',
+        'Enroll Today and Prepare for the Future',
+    ];
+@endphp
+
+<section class="ml-academy-ticker"
+         aria-label="Academy admissions information">
+
+    <a href="{{ route('choose.university') }}"
+       class="ml-ticker-label">
+        ENROLL NOW
+    </a>
+
+    <div class="ml-ticker-window" tabindex="0">
+
+        <div class="ml-ticker-track" id="academy-ticker-track">
+
+            @for($copy = 0; $copy < 2; $copy++)
+
+                <div class="ml-ticker-group"
+                     @if($copy > 0) aria-hidden="true" @endif>
+
+                    @foreach($academyTickerItems as $item)
+                        <span>{{ $item }}</span>
+                    @endforeach
+
+                </div>
+
+            @endfor
+
+        </div>
+
+    </div>
+
+    <button type="button"
+            class="ml-ticker-control"
+            aria-controls="academy-ticker-track"
+            aria-pressed="false"
+            onclick="
+                const paused = this.getAttribute('aria-pressed') !== 'true';
+                this.setAttribute('aria-pressed', String(paused));
+                this.textContent = paused ? 'Resume' : 'Pause';
+                document.getElementById('academy-ticker-track')
+                    .classList.toggle('ml-ticker-paused', paused);
+            ">
+        Pause
+    </button>
+
+</section>
 
 
     {{-- =========================================================
