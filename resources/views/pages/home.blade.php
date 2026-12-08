@@ -699,6 +699,68 @@
 </section>
 
 
+
+    {{-- AFRICA'S AI FUTURE - FEATURED VIDEO --}}
+    <section aria-labelledby="africa-ai-future-title"
+             style="background:#F7F9FC;padding:clamp(36px,5vw,64px) 0;border-bottom:1px solid #E5E9F0;">
+
+        <div class="ml-container">
+            <div style="max-width:960px;margin:0 auto;text-align:center;">
+
+                <p style="color:#C90000;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px;">
+                    Africa's AI Future
+                </p>
+
+                <h2 id="africa-ai-future-title"
+                    style="color:#00104B;font-weight:800;font-size:clamp(26px,3.2vw,40px);line-height:1.18;letter-spacing:-.025em;max-width:850px;margin:0 auto 18px;">
+                    The Next Generation of African Millionaires Will Be Different
+                </h2>
+
+                <p style="color:#475569;font-size:16px;line-height:1.75;max-width:780px;margin:0 auto 28px;">
+                    Africa's next generation of innovators and entrepreneurs
+                    could emerge from young people building intelligent
+                    solutions to the continent's biggest challenges.
+                    Every problem presents an opportunity for innovation,
+                    entrepreneurship and wealth creation.
+                </p>
+
+                <div style="overflow:hidden;border-radius:12px;background:#000;box-shadow:0 12px 35px rgba(0,16,75,.12);">
+
+                    <video controls playsinline preload="metadata"
+                           aria-label="The next generation of African millionaires will be different"
+                           style="display:block;width:100%;height:auto;max-height:600px;object-fit:contain;">
+                        <source src="{{ asset('videos/africa-ai-future.mp4') }}" type="video/mp4">
+                        Your browser does not support video playback.
+                    </video>
+
+                </div>
+
+                <h3 style="color:#00104B;font-weight:800;font-size:clamp(21px,2.5vw,28px);line-height:1.3;margin-top:28px;">
+                    Don't Just Consume AI. Build With It.
+                </h3>
+
+                <p style="color:#475569;font-size:16px;line-height:1.75;max-width:720px;margin:12px auto 0;">
+                    At Moose Loon AI Academy, we believe young Africans
+                    should become developers, innovators and entrepreneurs
+                    capable of solving real-world problems through
+                    artificial intelligence.
+                </p>
+
+                <a href="{{ route('choose.university') }}"
+                   style="display:inline-block;margin-top:24px;background:#C90000;color:#fff;padding:14px 28px;border-radius:6px;font-size:15px;font-weight:700;">
+                    Start Your AI Journey Today
+                </a>
+
+                <p style="color:#00104B;font-size:13px;font-weight:600;line-height:1.8;margin-top:16px;">
+                    KES 5,500 &nbsp; | &nbsp; 8 Weeks
+                    &nbsp; | &nbsp; 100% Online &amp; Self-Paced
+                </p>
+
+            </div>
+        </div>
+
+    </section>
+
     {{-- =========================================================
          CREDIBILITY / POSITIONING STRIP
     ========================================================== --}}
