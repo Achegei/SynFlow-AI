@@ -1021,6 +1021,211 @@
     </section>
 
 
+
+    {{-- PROGRAMME OBJECTIVES AND PRACTICAL LEARNING OUTCOMES --}}
+    <section id="practical-learning-outcomes"
+             aria-labelledby="practical-outcomes-title"
+             style="background:#fff;padding:clamp(40px,6vw,80px) 0;border-top:1px solid #E2E8F0;">
+
+        <div class="ml-container">
+
+            <div style="max-width:920px;margin:0 auto 36px;text-align:center;">
+
+                <p style="color:#C90000;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px;">
+                    Programme Objectives &amp; Practical Learning Outcomes
+                </p>
+
+                <h2 id="practical-outcomes-title"
+                    style="font-size:clamp(28px,3.5vw,44px);font-weight:800;color:#00104B;line-height:1.2;">
+                    We Don't Just Teach AI.
+                </h2>
+
+                <p style="font-size:clamp(20px,2.5vw,30px);font-weight:800;color:#C90000;line-height:1.3;margin-top:12px;">
+                    We Teach Students to Solve Real-World Problems With AI.
+                </p>
+
+            </div>
+
+            <div style="background:#F7F9FC;border:1px solid #E2E8F0;border-left:4px solid #C90000;border-radius:12px;padding:clamp(20px,3vw,32px);margin-bottom:36px;">
+
+                <h3 style="font-size:24px;font-weight:800;color:#00104B;margin-bottom:20px;">
+                    Programme Objectives
+                </h3>
+
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;">
+
+                    <div style="display:flex;align-items:flex-start;gap:12px;">
+                        <span style="color:#C90000;font-weight:800;">01</span>
+                        <p style="color:#334155;line-height:1.7;">Empower students to identify real-world problems and develop AI-powered solutions.</p>
+                    </div>
+
+                    <div style="display:flex;align-items:flex-start;gap:12px;">
+                        <span style="color:#C90000;font-weight:800;">02</span>
+                        <p style="color:#334155;line-height:1.7;">Develop practical solutions that benefit schools, homes and communities.</p>
+                    </div>
+
+                    <div style="display:flex;align-items:flex-start;gap:12px;">
+                        <span style="color:#C90000;font-weight:800;">03</span>
+                        <p style="color:#334155;line-height:1.7;">Improve digital literacy and technological confidence.</p>
+                    </div>
+
+                    <div style="display:flex;align-items:flex-start;gap:12px;">
+                        <span style="color:#C90000;font-weight:800;">04</span>
+                        <p style="color:#334155;line-height:1.7;">Strengthen entrepreneurial and innovation skills.</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <h3 style="font-size:clamp(24px,3vw,32px);font-weight:800;color:#00104B;text-align:center;margin-bottom:12px;">
+                Practical AI Projects and Learning Outcomes
+            </h3>
+
+            <p style="color:#475569;text-align:center;line-height:1.7;max-width:760px;margin:0 auto 28px;">
+                Explore examples of real-world challenges students can address by applying artificial intelligence, automation and innovative thinking.
+            </p>
+
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;">
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 01</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">School Cleanliness</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Develop AI-assisted solutions to identify dirty areas, improve school cleanliness and organise cleaning schedules.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 02</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">Waste Management</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Develop smart waste sorting, collection and recycling solutions.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 03</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">Water Conservation</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Identify water wastage and leaking taps, and develop water conservation solutions.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 04</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">Electricity Conservation</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Develop AI-assisted solutions to reduce unnecessary electricity consumption.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 05</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">School Gardens</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Use AI to identify plant diseases and recommend watering schedules.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 06</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">Food Wastage</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Develop solutions to monitor and reduce food wastage in school dining halls.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 07</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">Personal Hygiene</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Create AI-powered educational programmes that promote personal hygiene and healthy habits.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 08</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">Lost and Found</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Develop intelligent digital systems to help students recover lost belongings.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 09</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">Academic Performance</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Create personalised AI study assistants to improve learning outcomes.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 10</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">Time Management</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Develop intelligent study, revision and school activity schedules.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 11</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">School Libraries</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Develop AI-powered book recommendation and library management solutions.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 12</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">Environmental Protection</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Develop solutions to promote tree planting and environmental conservation.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 13</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">School Maintenance</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Create digital systems for reporting broken desks, leaking taps and damaged school facilities.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 14</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">Student Innovation</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Identify everyday school and community challenges and develop practical AI-powered solutions.</p>
+                </article>
+
+                <article style="background:#fff;border:1px solid #E2E8F0;border-top:3px solid #00104B;border-radius:10px;padding:22px;">
+                    <p style="color:#C90000;font-size:12px;font-weight:800;margin-bottom:10px;">PROJECT 15</p>
+                    <h4 style="color:#00104B;font-size:18px;font-weight:800;margin-bottom:10px;">Entrepreneurship</h4>
+                    <p style="color:#475569;font-size:15px;line-height:1.7;">Identify local problems and develop innovative AI-assisted business solutions.</p>
+                </article>
+
+            </div>
+
+            <div style="margin-top:36px;background:#F0F5FC;border-radius:12px;padding:28px;text-align:center;">
+                <p style="color:#00104B;font-size:clamp(17px,2vw,21px);font-weight:700;line-height:1.7;">
+                    Moose Loon AI Academy goes beyond teaching Artificial Intelligence by empowering students to become innovators, critical thinkers and practical problem-solvers.
+                </p>
+            </div>
+
+            <div style="margin-top:28px;background:#00104B;color:#fff;border-radius:12px;padding:clamp(24px,4vw,40px);text-align:center;">
+
+                <h3 style="font-size:24px;font-weight:800;margin-bottom:24px;">
+                    Our Approach
+                </h3>
+
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;">
+
+                    <div style="border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:18px;">
+                        <p style="font-size:13px;font-weight:700;color:#FCA5A5;margin-bottom:8px;">STEP 01</p>
+                        <p style="font-size:18px;font-weight:800;">Identify a Problem</p>
+                    </div>
+
+                    <div style="border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:18px;">
+                        <p style="font-size:13px;font-weight:700;color:#FCA5A5;margin-bottom:8px;">STEP 02</p>
+                        <p style="font-size:18px;font-weight:800;">Apply AI</p>
+                    </div>
+
+                    <div style="border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:18px;">
+                        <p style="font-size:13px;font-weight:700;color:#FCA5A5;margin-bottom:8px;">STEP 03</p>
+                        <p style="font-size:18px;font-weight:800;">Create a Solution</p>
+                    </div>
+
+                    <div style="border:1px solid rgba(255,255,255,.3);border-radius:8px;padding:18px;">
+                        <p style="font-size:13px;font-weight:700;color:#FCA5A5;margin-bottom:8px;">STEP 04</p>
+                        <p style="font-size:18px;font-weight:800;">Make an Impact</p>
+                    </div>
+
+                </div>
+
+                <a href="{{ route('choose.university') }}"
+                   style="display:inline-block;margin-top:28px;background:#C90000;color:#fff;padding:14px 28px;border-radius:6px;font-weight:700;">
+                    Start Your AI Learning Journey
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
     {{-- =========================================================
          ACADEMY CURRICULUM PATHWAYS
     ========================================================== --}}
